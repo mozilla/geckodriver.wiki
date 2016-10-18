@@ -1,0 +1,1 @@
+Geckodriver is designed to drive gecko-based web browser, like Mozilla Firefox.
