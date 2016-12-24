@@ -16,13 +16,13 @@ Welcome to the geckodriver wiki!
     
         @Test
         public void findMarionetteOnGithub() {
-            WebDriver driver = new FirefoxDriver();
+            WebDriver driver = new FirefoxDriver();    //Open Firefox
             WebDriverWait wait = new WebDriverWait(driver, 10);
-            driver.get("https://github.com");
-            driver.findElement(By.className("header-search-input")).sendKeys("geckodriver" + Keys.RETURN);
-            wait.until(titleContains("Search"));
-            driver.findElement(By.linkText("mozilla/geckodriver")).click();
-            wait.until(titleContains("mozilla/geckodriver"));
+            driver.get("https://github.com");    //Open github
+            driver.findElement(By.className("header-search-input")).sendKeys("geckodriver" + Keys.RETURN);    //Type into the search bar
+            wait.until(titleContains("Search"));    //Wait for the search results page
+            driver.findElement(By.linkText("mozilla/geckodriver")).click();    //Open the geckodriver project
+            wait.until(titleContains("mozilla/geckodriver"));    //Wait for the project page
             driver.quit();
         }
     }
