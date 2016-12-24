@@ -23,6 +23,7 @@ Welcome to the geckodriver wiki!
             wait.until(titleContains("Search"));    //Wait for the search results page
             driver.findElement(By.linkText("mozilla/geckodriver")).click();    //Open the geckodriver project
             wait.until(titleContains("mozilla/geckodriver"));    //Wait for the project page
-            driver.quit();
+            System.out.println(driver.findElement(By.cssSelector("article>p")).getText());
+            driver.quit();    //Close Firefox
         }
     }
