@@ -1,4 +1,4 @@
-Releasing geckodriver is ridiculously easy because most of the heavy lifting is taken care of by our [CI system on Travis](https://travis-ci.org/mozilla/geckodriver).  If tag a commit with `vX.Y.Z`, it will trigger [special post-build behaviour](https://github.com/mozilla/geckodriver/blob/master/build.sh#L159) to compile release builds and make packages.  These packages will then be [uploaded to GitHub as a new release](https://github.com/mozilla/geckodriver/blob/master/.travis.yml#L78).
+Releasing geckodriver is ridiculously easy because most of the heavy lifting is taken care of by our [CI system on Travis](https://travis-ci.org/mozilla/geckodriver).  When you tag a commit with `vX.Y.Z`, this will trigger [a special post-build path](https://github.com/mozilla/geckodriver/blob/master/build.sh#L159) to compile release builds and make release packages.  These packages will then be [uploaded to GitHub as a new release](https://github.com/mozilla/geckodriver/blob/master/.travis.yml#L78).
 
 To release a new version of geckodriver, follow these simple steps:
 
@@ -32,4 +32,12 @@ Run:
 
     % git push --tags
 
+## 6. Update the release description
+
+Copy the [Markdown from the raw change log](https://raw.githubusercontent.com/mozilla/geckodriver/master/CHANGES.md) into the [description of the latest release](https://github.com/mozilla/geckodriver/releases).  This will highlight for the end-users what changes were made in that particular package.
+
 Congratulations! You’ve released geckodriver!
+
+## Future work
+
+In the future, we intend to [sign releases](https://github.com/mozilla/geckodriver/issues/292) so that they are verifiable.
