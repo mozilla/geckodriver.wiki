@@ -28,6 +28,7 @@ public class GeckoDriver {
         System.out.println(driver.findElement(By.cssSelector("article>p")).getText());
         driver.quit();
     }
+
 }
 ```
 
