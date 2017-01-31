@@ -20,7 +20,7 @@ After you’ve changed the version number, run `cargo build`, **and check in the
 
 Run the following command:
 
-    % git tag -a
+    % git tag -a 'vX.Y.Z'
 
 Write the following in the annotation:
 
