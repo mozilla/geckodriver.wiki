@@ -30,6 +30,7 @@ Write the following in the annotation:
 
 Run:
 
+    % git push
     % git push --tags
 
 ## 6. Update the release description
