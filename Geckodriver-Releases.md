@@ -12,7 +12,11 @@ The following table shows a mapping between [geckodriver releases](https://githu
     <th>max
   </tr>
  </thead>
-
+ <tr>
+  <td>0.22.0
+  <td>≥ 3.11 (3.14 Python)
+  <td>57
+  <td>n/a
  <tr>
   <td>0.21.0
   <td>≥ 3.11 (3.14 Python)
